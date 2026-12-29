@@ -9,7 +9,7 @@ PW Institute of Innovation, applying for UI/UX internships.
    - Figma: https://www.figma.com/design/ie525AgjCJLlNFsysKW34C
 2. **Travel Planner** — Travel destination planner · UI/UX
    (with Mohd Fahad — Frontend)
-   - GitHub: https://github.com/mohdfahad0408/Travel-Planner
+   - Live site: https://mohdfahad0408.github.io/Travel-Planner/
 
 ## Contact
 
