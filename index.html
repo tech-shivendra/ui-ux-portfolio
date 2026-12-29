@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232200e0'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='37' font-weight='600' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<title>Shivendra Pratap Singh — UI/UX Portfolio</title>
+<meta name="description" content="Shivendra Pratap Singh, UI/UX designer and second-year student at PW Institute of Innovation. Open to UI/UX internships.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Shivendra Pratap Singh — UI/UX Portfolio">
+<meta property="og:description" content="UI/UX designer, second year at PW Institute of Innovation. Open to UI/UX internships.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --ink:#111116; --muted:#6d6d76; --line:#e6e6ea;
+    --accent:#2200e0; --selection-ink:#ffffff;
+    --panel-1:#eef0ff; --panel-2:#edf6e4;
+    --screen:#ffffff; --screen-ink:#141414; --screen-muted:#6f6f68; --screen-line:#e4e4ea;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c0c10; --ink:#f2f2f5; --muted:#9a9aa4; --line:#26262e;
+      --accent:#8f7bff; --selection-ink:#0c0c10;
+      --panel-1:#17172e; --panel-2:#16220f;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--accent);color:var(--selection-ink)}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  @media (max-width:640px){ .wrap{padding:0 20px} }
+  .label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;font-weight:500;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:96px 0 88px}
+  @media (max-width:640px){ .hero{padding:64px 0} }
+  .avail{display:inline-flex;align-items:center;gap:9px}
+  .avail .dot{width:8px;height:8px;border-radius:50%;background:#00b84f;flex:none}
+  h1{
+    font-size:clamp(48px,12.5vw,112px);line-height:1.02;letter-spacing:-.04em;
+    font-weight:500;margin:28px 0 24px;
+  }
+  h1 span{display:block}
+  .role{font-size:clamp(22px,3.4vw,32px);letter-spacing:-.02em;font-weight:500;margin:0}
+  .role span{color:var(--muted);font-weight:400}
+  .links{display:flex;flex-wrap:wrap;gap:8px 36px;margin-top:48px}
+  .links a{
+    text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;min-height:44px;
+    display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid var(--ink);
+    transition:color .18s,border-color .18s;
+  }
+  .links a:hover{color:var(--accent);border-color:var(--accent)}
+  .links a .arr{transition:transform .18s}
+  .links a:hover .arr{transform:translate(2px,-2px)}
+
+  /* ---------- work ---------- */
+  .work-head{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    padding:22px 0;border-top:1px solid var(--line);
+  }
+  .project{padding:64px 0 72px;border-top:1px solid var(--line)}
+  @media (max-width:640px){ .project{padding:48px 0 56px} }
+  .proj-head{
+    display:flex;align-items:baseline;justify-content:space-between;gap:16px 32px;
+    flex-wrap:wrap;margin-bottom:36px;
+  }
+  .proj-title{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+  .proj-title .num{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+  .proj-title h2{font-size:clamp(36px,5.6vw,58px);letter-spacing:-.035em;line-height:1;font-weight:500;margin:0}
+  .proj-desc{color:var(--muted);font-size:18px;margin:0}
+  .ext-link{
+    text-decoration:none;font-weight:500;font-size:15.5px;min-height:44px;
+    display:inline-flex;align-items:center;gap:8px;padding:10px 0;
+    border-bottom:1px solid var(--ink);transition:color .18s,border-color .18s;
+  }
+  .ext-link:hover{color:var(--accent);border-color:var(--accent)}
+  .ext-link .arr{transition:transform .18s}
+  .ext-link:hover .arr{transform:translate(2px,-2px)}
+
+  .panel{
+    display:flex;align-items:center;justify-content:center;
+    border-radius:20px;padding:64px 24px;text-decoration:none;
+  }
+  @media (max-width:640px){ .panel{padding:44px 16px;border-radius:16px} }
+  .panel.p1{background:var(--panel-1)} .panel.p2{background:var(--panel-2)}
+
+  /* product screens (visual only) */
+  .browser{
+    background:var(--screen);color:var(--screen-ink);border-radius:16px;
+    width:min(580px,100%);overflow:hidden;font-size:13px;line-height:1.4;text-align:left;
+    box-shadow:0 24px 54px rgba(11,11,30,.16);
+  }
+  .browser-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--screen-line)}
+  .browser-bar i{width:10px;height:10px;border-radius:50%;display:block;background:#e0e0e6}
+  .browser-bar .url{margin-left:8px;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--screen-muted)}
+  .screen-title{display:block;margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em}
+  .mock-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .pill{display:inline-flex;border-radius:999px;padding:4px 11px;font-size:11px;font-weight:600;background:#eef0ff;color:#2200e0}
+  .pill.green{background:#e2f6e9;color:#067a37}
+  .progress{display:block;height:8px;border-radius:99px;background:#e9e9ee;overflow:hidden}
+  .progress i{display:block;height:100%;background:#2200e0;border-radius:99px}
+  .line-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--screen-line)}
+  .line-row:last-child{border-bottom:0}
+  .check{width:21px;height:21px;border-radius:7px;flex:none;display:grid;place-items:center;
+    border:1.5px solid #c9c9d2;color:#fff;font-size:12px;font-weight:700}
+  .check.done{background:#2200e0;border-color:#2200e0}
+  .line-row b{font-size:13.5px;font-weight:600}
+  .line-row .end{margin-left:auto;color:var(--screen-muted);font-size:11.5px;white-space:nowrap}
+
+  /* LearnHub screen */
+  .lms{display:grid;grid-template-columns:128px 1fr}
+  @media (max-width:520px){ .lms{grid-template-columns:1fr} .lms-side{display:none} }
+  .lms-side{border-right:1px solid var(--screen-line);padding:20px 16px;display:grid;gap:12px;align-content:start}
+  .lms-logo{font-weight:700;font-size:16px;letter-spacing:-.02em}
+  .lms-logo span{color:#2200e0}
+  .lms-side i{display:block;height:9px;border-radius:99px;background:#e9e9ee}
+  .lms-side i.on{background:#2200e0;width:72%}
+  .lms-side i:nth-child(3){width:86%} .lms-side i:nth-child(4){width:64%} .lms-side i:nth-child(5){width:78%}
+  .lms-main{display:block;padding:22px;min-width:0}
+  .continue{display:block;border-radius:14px;padding:16px;background:#eef0ff;margin:16px 0 6px}
+  .continue b{font-size:14.5px}
+  .continue .pct{font-family:"IBM Plex Mono",monospace;font-size:12px;color:#2200e0;font-weight:500}
+  .continue .progress{margin-top:11px;background:#d9dcff}
+
+  /* Travel Planner screen */
+  .travel-main{display:block;padding:22px}
+  .travel-search{
+    display:flex;align-items:center;gap:10px;margin:16px 0 18px;
+    border:1px solid var(--screen-line);border-radius:999px;padding:11px 16px;
+    color:var(--screen-muted);font-size:12.5px;
+  }
+  .travel-search .go{margin-left:auto;background:#067a37;color:#fff;border-radius:999px;
+    padding:5px 13px;font-weight:700;font-size:11.5px}
+  .dest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media (max-width:520px){ .dest-grid{grid-template-columns:1fr 1fr} .dest-grid .dest:last-child{display:none} }
+  .dest b{display:block;font-size:13px;margin-top:9px}
+  .dest span{color:var(--screen-muted);font-size:11.5px}
+  .dest-img{display:block;height:74px;border-radius:13px}
+  .dest-img.d1{background:linear-gradient(150deg,#bfe3c8,#5da873)}
+  .dest-img.d2{background:linear-gradient(150deg,#bcd9f2,#5b93c4)}
+  .dest-img.d3{background:linear-gradient(150deg,#f6d9b8,#d99a5b)}
+
+  /* ---------- skills / contact / footer ---------- */
+  .skills{
+    display:flex;justify-content:space-between;align-items:baseline;gap:12px 32px;flex-wrap:wrap;
+    padding:28px 0;border-top:1px solid var(--line);
+  }
+  .skills p{margin:0;font-size:18px;font-weight:500;letter-spacing:-.01em}
+  .contact{padding:96px 0 88px;border-top:1px solid var(--line)}
+  @media (max-width:640px){ .contact{padding:64px 0} }
+  .contact h2{font-size:clamp(44px,8vw,84px);letter-spacing:-.04em;line-height:1;font-weight:500;margin:24px 0 40px}
+  .email{
+    display:inline-block;padding:8px 0;
+    font-size:clamp(17px,3.6vw,30px);font-weight:500;letter-spacing:-.02em;
+    text-decoration:none;border-bottom:2px solid var(--ink);
+    overflow-wrap:anywhere;transition:color .18s,border-color .18s;
+  }
+  .email:hover{color:var(--accent);border-color:var(--accent)}
+  footer{padding:14px 0 26px;border-top:1px solid var(--line)}
+  .foot-in{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}
+  .foot-in a{
+    text-decoration:none;min-height:44px;padding:10px 0;
+    display:inline-flex;align-items:center;
+  }
+  .foot-in a:hover{color:var(--accent)}
+
+  @media print{
+    .project,.contact{break-inside:avoid}
+    .panel{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <header class="hero">
+    <span class="label avail"><span class="dot" aria-hidden="true"></span>Open to UI/UX internships</span>
+    <h1><span>Shivendra</span><span>Pratap Singh</span></h1>
+    <p class="role">UI/UX Designer <span>· PW Institute of Innovation, Year 2</span></p>
+    <nav class="links" aria-label="Contact and profiles">
+      <a href="mailto:Shivendra.singh.sot25@pwioi.com" aria-label="Email Shivendra Pratap Singh">Email <span class="arr" aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/shivendra-pratap-singh-998b772a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+      <a href="https://www.figma.com/design/ie525AgjCJLlNFsysKW34C" target="_blank" rel="noopener" aria-label="LearnHub LMS in Figma (opens in a new tab)">Figma <span class="arr" aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="work-head">
+      <span class="label">Selected work</span>
+      <span class="label">02</span>
+    </div>
+
+    <article class="project">
+      <div class="proj-head">
+        <div class="proj-title"><span class="num">01</span><h2>LearnHub LMS</h2></div>
+        <p class="proj-desc">Student learning dashboard · 30 screens · Concept</p>
+        <a class="ext-link" href="https://www.figma.com/design/ie525AgjCJLlNFsysKW34C" target="_blank" rel="noopener" aria-label="Open LearnHub LMS in Figma (opens in a new tab)">Figma <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+      <a class="panel p1" href="https://www.figma.com/design/ie525AgjCJLlNFsysKW34C" target="_blank" rel="noopener" aria-label="Open LearnHub LMS in Figma (opens in a new tab)">
+        <span class="browser" aria-hidden="true">
+          <span class="browser-bar"><i></i><i></i><i></i><span class="url">learnhub.college</span></span>
+          <span class="lms">
+            <span class="lms-side"><span class="lms-logo">Learn<span>Hub</span></span><i class="on"></i><i></i><i></i><i></i></span>
+            <span class="lms-main">
+              <span class="mock-row">
+                <span class="screen-title">Namaste, Shivendra</span><span class="pill">Sem 4</span>
+              </span>
+              <span class="continue">
+                <span class="mock-row"><b>Data Structures</b><span class="pct">60%</span></span>
+                <span class="progress"><i style="width:60%"></i></span>
+              </span>
+              <span class="line-row"><span class="check done">✓</span><b>Tree Traversals</b><span class="end">24 min</span></span>
+              <span class="line-row"><span class="check done">✓</span><b>Binary Search Trees</b><span class="end">21 min</span></span>
+              <span class="line-row"><span class="check"></span><b>Heaps &amp; Priority Queues</b><span class="end">16 min</span></span>
+            </span>
+          </span>
+        </span>
+      </a>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <div class="proj-title"><span class="num">02</span><h2>Travel Planner</h2></div>
+        <p class="proj-desc">Travel destination planner · UI/UX · with Mohd Fahad (Frontend)</p>
+        <a class="ext-link" href="https://github.com/mohdfahad0408/Travel-Planner" target="_blank" rel="noopener" aria-label="Open Travel Planner on GitHub (opens in a new tab)">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+      <a class="panel p2" href="https://github.com/mohdfahad0408/Travel-Planner" target="_blank" rel="noopener" aria-label="Open Travel Planner on GitHub (opens in a new tab)">
+        <span class="browser" aria-hidden="true">
+          <span class="browser-bar"><i></i><i></i><i></i><span class="url">travel-planner</span></span>
+          <span class="travel-main">
+            <span class="mock-row">
+              <span class="screen-title">Where to next?</span><span class="pill green">Plan</span>
+            </span>
+            <span class="travel-search">Search destinations<span class="go">Explore</span></span>
+            <span class="dest-grid">
+              <span class="dest"><span class="dest-img d1"></span><b>Mountains</b><span>Treks &amp; stays</span></span>
+              <span class="dest"><span class="dest-img d2"></span><b>Beaches</b><span>Coastal trips</span></span>
+              <span class="dest"><span class="dest-img d3"></span><b>Cities</b><span>Weekend plans</span></span>
+            </span>
+          </span>
+        </span>
+      </a>
+    </article>
+
+    <div class="skills">
+      <span class="label">Skills</span>
+      <p>UI/UX · Figma</p>
+    </div>
+
+    <section class="contact" id="contact">
+      <span class="label">Internship</span>
+      <h2>Let&rsquo;s talk.</h2>
+      <a class="email" href="mailto:Shivendra.singh.sot25@pwioi.com">Shivendra.singh.sot25@pwioi.com</a>
+      <nav class="links" aria-label="Profiles">
+        <a href="https://www.linkedin.com/in/shivendra-pratap-singh-998b772a4/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+        <a href="https://www.figma.com/design/ie525AgjCJLlNFsysKW34C" target="_blank" rel="noopener" aria-label="LearnHub LMS in Figma (opens in a new tab)">Figma <span class="arr" aria-hidden="true">↗</span></a>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-in label">
+      <span>© 2026 Shivendra Pratap Singh</span>
+      <a href="#top">Top ↑</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
